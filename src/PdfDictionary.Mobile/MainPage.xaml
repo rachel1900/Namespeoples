@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PdfDictionary.Mobile.MainPage"
+             Title="译名手册">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+            <Entry x:Name="SearchEntry"
+                   Placeholder="输入外文或中文"
+                   HeightRequest="40"
+                   Completed="OnSearchRequested"/>
+            <Picker x:Name="ModePicker"
+                    Title="查询方向"
+                    SelectedIndex="0">
+                <Picker.Items>
+                    <x:String>外文 → 中文</x:String>
+                    <x:String>中文 → 外文</x:String>
+                </Picker.Items>
+            </Picker>
+            <Button x:Name="SearchButton"
+                    Text="查询"
+                    Clicked="SearchButton_Clicked"/>
+            <CollectionView x:Name="ResultsView"
+                            SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="12" Margin="0,4">
+                            <VerticalStackLayout Spacing="4">
+                                <Label Text="{Binding Headword}" FontAttributes="Bold"/>
+                                <Label Text="{Binding Chinese}"/>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

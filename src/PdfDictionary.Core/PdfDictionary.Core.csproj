@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>PdfDictionary.Core</RootNamespace>
+    <AssemblyName>PdfDictionary.Core</AssemblyName>
+  </PropertyGroup>
+
+  <!-- Required NuGet packages:
+       Microsoft.EntityFrameworkCore
+       Microsoft.EntityFrameworkCore.Sqlite
+  -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>

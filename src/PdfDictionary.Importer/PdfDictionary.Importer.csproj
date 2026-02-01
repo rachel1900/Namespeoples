@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>PdfDictionary.Importer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PdfDictionary.Core\PdfDictionary.Core.csproj" />
+  </ItemGroup>
+
+  <!-- Required NuGet packages:
+       Tesseract - OCR (configure tessdata path and language "eng+chi_sim" in code)
+       Microsoft.EntityFrameworkCore + Microsoft.EntityFrameworkCore.Sqlite (via Core)
+       PdfiumViewer - PDF rendering (render each page to Bitmap)
+  -->
+  <ItemGroup>
+    <PackageReference Include="PdfiumViewer" Version="2.13.0" />
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="Tesseract.Drawing" Version="5.2.0" />
+  </ItemGroup>
+
+</Project>

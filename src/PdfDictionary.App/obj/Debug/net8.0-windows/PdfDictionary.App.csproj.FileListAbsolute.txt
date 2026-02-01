@@ -1,0 +1,5 @@
+/Users/tingting/Desktop/cursor/译名手册/src/PdfDictionary.App/obj/Debug/net8.0-windows/PdfDictionary.App.csproj.AssemblyReference.cache
+/Users/tingting/Desktop/cursor/译名手册/src/PdfDictionary.App/obj/Debug/net8.0-windows/PdfDictionary.App.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tingting/Desktop/cursor/译名手册/src/PdfDictionary.App/obj/Debug/net8.0-windows/PdfDictionary.App.AssemblyInfoInputs.cache
+/Users/tingting/Desktop/cursor/译名手册/src/PdfDictionary.App/obj/Debug/net8.0-windows/PdfDictionary.App.AssemblyInfo.cs
+/Users/tingting/Desktop/cursor/译名手册/src/PdfDictionary.App/obj/Debug/net8.0-windows/PdfDictionary.App.csproj.CoreCompileInputs.cache
